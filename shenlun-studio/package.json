@@ -1,0 +1,21 @@
+{
+  "name": "shenlun-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.21.0"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "curate:essays": "node scripts/collect-public-essays.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.1.2",
+    "lucide-static": "^1.91.0",
+    "mammoth": "^1.13.1",
+    "pdf-parse": "^2.4.5"
+  },
+  "description": "本地申论知识库、素材检索、写作训练与 AI 批改",
+  "license": "MIT"
+}
