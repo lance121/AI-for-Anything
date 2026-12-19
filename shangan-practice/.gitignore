@@ -1,0 +1,17 @@
+node_modules/
+dist/
+out/
+coverage/
+.env
+.env.*
+!.env.example
+*.sqlite*
+*.db
+*.db-wal
+*.db-shm
+*.log
+*.tsbuildinfo
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

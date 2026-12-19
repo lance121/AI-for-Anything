@@ -1,0 +1,1 @@
+{"chunkSize":5,"modules":[{"name":"言语理解","id":"verbal","count":2000,"excluded":[]},{"name":"判断推理","id":"reasoning","count":2000,"excluded":[]},{"name":"数量关系","id":"quantity","count":2000,"excluded":["数量关系-0764"]},{"name":"资料分析","id":"data-analysis","count":2000,"excluded":[]},{"name":"常识判断","id":"common-sense","count":2000,"excluded":["常识判断-0338"]}]}

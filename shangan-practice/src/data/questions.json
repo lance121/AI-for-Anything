@@ -1,0 +1,452 @@
+[
+  {
+    "id": "v01", "moduleId": "verbal", "knowledgePoint": "逻辑填空",
+    "stem": "基层治理既要有制度的刚性，也要有人情的温度。只有把原则性与灵活性有机结合，才能让政策执行既不失尺度，又更有____。",
+    "options": [{"key":"A","text":"速度"},{"key":"B","text":"力度"},{"key":"C","text":"温度"},{"key":"D","text":"难度"}],
+    "answer": "C", "analysis": "前文以“刚性”和“温度”对举，后句“既不失尺度”对应原则性，空格应对应人情关怀，选“温度”。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "v02", "moduleId": "verbal", "knowledgePoint": "逻辑填空",
+    "stem": "面对海量信息，真正稀缺的已不是获取信息的渠道，而是从纷繁材料中____关键线索、形成独立判断的能力。",
+    "options": [{"key":"A","text":"提炼"},{"key":"B","text":"复制"},{"key":"C","text":"回避"},{"key":"D","text":"堆砌"}],
+    "answer": "A", "analysis": "“从纷繁材料中”强调筛选并概括，“提炼关键线索”搭配恰当，其余词语不符合独立判断的语境。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "v03", "moduleId": "verbal", "knowledgePoint": "逻辑填空",
+    "stem": "城市更新不能简单理解为大拆大建，而应在保留历史肌理的基础上，____公共空间的功能，让老街区重新焕发生机。",
+    "options": [{"key":"A","text":"削弱"},{"key":"B","text":"激活"},{"key":"C","text":"隐藏"},{"key":"D","text":"封闭"}],
+    "answer": "B", "analysis": "后文“重新焕发生机”说明要增强公共空间作用，“激活功能”与语义方向一致。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v04", "moduleId": "verbal", "knowledgePoint": "逻辑填空",
+    "stem": "科学传播如果一味追求戏剧化效果，可能在短期内吸引眼球，却会____公众对科学边界的认识。",
+    "options": [{"key":"A","text":"澄清"},{"key":"B","text":"拓展"},{"key":"C","text":"模糊"},{"key":"D","text":"巩固"}],
+    "answer": "C", "analysis": "“却”表示转折，前句短期有利，后句应为长期负面影响；戏剧化容易造成夸张，从而“模糊”科学边界。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v05", "moduleId": "verbal", "knowledgePoint": "逻辑填空",
+    "stem": "优秀的传统文化不是静止的标本，而是一条不断流动的河流。只有在创造性转化中，它才能____新的时代内涵。",
+    "options": [{"key":"A","text":"消解"},{"key":"B","text":"承载"},{"key":"C","text":"拒绝"},{"key":"D","text":"割裂"}],
+    "answer": "B", "analysis": "传统文化通过转化容纳新时代意义，“承载内涵”搭配自然，也与“流动的河流”这一比喻相呼应。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v06", "moduleId": "verbal", "knowledgePoint": "片段阅读",
+    "stem": "许多城市开始建设口袋公园。它们面积不大，却能利用街角、桥下等零散空间，为居民提供短时休憩和邻里交往的场所。与大型公园相比，口袋公园更贴近日常生活，也更容易覆盖老旧社区。该段文字主要说明：",
+    "options": [{"key":"A","text":"大型公园建设成本过高"},{"key":"B","text":"口袋公园具有便民和空间利用优势"},{"key":"C","text":"老旧社区缺少商业设施"},{"key":"D","text":"城市零散空间必须全部绿化"}],
+    "answer": "B", "analysis": "文段围绕口袋公园展开，重点列举其利用零散空间、贴近居民、覆盖社区等优势，B项概括完整。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "v07", "moduleId": "verbal", "knowledgePoint": "片段阅读",
+    "stem": "数字化可以提高古籍整理效率，但机器识别并不能替代专业校勘。古籍中的异体字、避讳字和版本差异，仍需研究者结合时代背景判断。因此，技术越进步，越需要明确人的专业责任。作者意在强调：",
+    "options": [{"key":"A","text":"古籍不适合数字化"},{"key":"B","text":"机器识别准确率很低"},{"key":"C","text":"技术应用仍需专业判断把关"},{"key":"D","text":"版本差异没有研究价值"}],
+    "answer": "C", "analysis": "首句肯定技术价值，随后以“但”指出不能替代专业校勘，结论落在人的专业责任，C项准确。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v08", "moduleId": "verbal", "knowledgePoint": "片段阅读",
+    "stem": "一些地方把夜间经济等同于延长商场营业时间，结果客流增长有限。夜间消费真正需要的是与城市文化、公共交通和社区生活相衔接的多样场景。由此可见，发展夜间经济应：",
+    "options": [{"key":"A","text":"取消商业营业时间限制"},{"key":"B","text":"只建设大型购物中心"},{"key":"C","text":"打造系统化、多元化消费场景"},{"key":"D","text":"减少公共交通夜间班次"}],
+    "answer": "C", "analysis": "文段先否定单纯延时营业，再提出文化、交通、社区相衔接的多样场景，核心是系统化和多元化。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v09", "moduleId": "verbal", "knowledgePoint": "片段阅读",
+    "stem": "阅读速度并非越快越好。面对新闻资讯，快速浏览有助于把握要点；面对理论著作，反复停顿、批注和回看反而更有效。阅读效率的关键，在于阅读方式与文本目标相匹配。最适合的标题是：",
+    "options": [{"key":"A","text":"慢读必然优于快读"},{"key":"B","text":"阅读需要因文而异"},{"key":"C","text":"如何提高浏览速度"},{"key":"D","text":"理论著作不宜阅读"}],
+    "answer": "B", "analysis": "结尾给出主旨：阅读方式要与文本目标匹配，即应根据文本选择快读或慢读，B项最贴切。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "v10", "moduleId": "verbal", "knowledgePoint": "片段阅读",
+    "stem": "生态补水能在一定时期改善河湖景观，但如果流域污染源未得到控制，补入的清水很快会被污染。因此，生态补水不能成为治理污染的替代品，而应与源头减排同步推进。这段文字重点指出：",
+    "options": [{"key":"A","text":"生态补水完全没有价值"},{"key":"B","text":"河湖景观不需要改善"},{"key":"C","text":"治水应将补水与源头治理结合"},{"key":"D","text":"污染源无法得到控制"}],
+    "answer": "C", "analysis": "“因此”之后是结论，强调补水不能替代治污，二者应同步推进，C项直接概括。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v11", "moduleId": "verbal", "knowledgePoint": "语句表达",
+    "stem": "将下列句子排序：①也能减少运输过程中的损耗 ②城市周边发展现代农业 ③既可以缩短农产品从田间到餐桌的距离 ④还能为市民提供休闲体验。正确顺序是：",
+    "options": [{"key":"A","text":"②③①④"},{"key":"B","text":"③②④①"},{"key":"C","text":"②①④③"},{"key":"D","text":"④②③①"}],
+    "answer": "A", "analysis": "②提出话题，③以“既”开启并列，①以“也”补充同类效益，④以“还能”递进到休闲功能，顺序为②③①④。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v12", "moduleId": "verbal", "knowledgePoint": "语句表达",
+    "stem": "填入横线最恰当的一句是：数据开放并不意味着数据可以无条件流通。____。只有在明确使用边界的基础上，数据价值才能被安全释放。",
+    "options": [{"key":"A","text":"所有数据都应永久封存"},{"key":"B","text":"隐私保护和安全审查仍不可缺位"},{"key":"C","text":"数据越多，结论一定越准确"},{"key":"D","text":"纸质材料将完全退出历史舞台"}],
+    "answer": "B", "analysis": "前句强调不能无条件流通，后句强调安全与边界，中间应承接数据安全要求，B项衔接最自然。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "v13", "moduleId": "verbal", "knowledgePoint": "语句表达",
+    "stem": "下列句子没有语病的是：",
+    "options": [{"key":"A","text":"通过完善服务流程，使群众办事时间明显缩短。"},{"key":"B","text":"能否坚持调查研究，是提高决策质量的重要基础。"},{"key":"C","text":"该社区建立了居民议事、意见收集和结果反馈机制。"},{"key":"D","text":"我们要防止类似问题不再发生。"}],
+    "answer": "C", "analysis": "A项缺少主语，B项两面对一面，D项否定不当；C项结构完整、搭配合理。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "v14", "moduleId": "verbal", "knowledgePoint": "语句表达",
+    "stem": "下列四句中，表达最连贯的是：",
+    "options": [{"key":"A","text":"雨停了，所以道路仍有积水。"},{"key":"B","text":"这项改革不仅提升了效率，而且优化了办事体验。"},{"key":"C","text":"由于天气晴朗，但是比赛延期。"},{"key":"D","text":"他虽然认真准备，因此顺利完成任务。"}],
+    "answer": "B", "analysis": "B项“不仅……而且……”递进关系成立；A、C、D的关联词与前后逻辑不匹配。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "v15", "moduleId": "verbal", "knowledgePoint": "语句表达",
+    "stem": "填入横线最恰当的一句是：博物馆的价值不只在于收藏文物，____。通过策展、教育和公共活动，沉睡的藏品才能进入当代人的精神生活。",
+    "options": [{"key":"A","text":"更在于建立过去与现实的联系"},{"key":"B","text":"因此文物数量越多越好"},{"key":"C","text":"但所有展览都应免费"},{"key":"D","text":"也不需要观众参与"}],
+    "answer": "A", "analysis": "后句说明通过多种活动让藏品进入当代生活，即建立历史与现实的联系，A项承上启下。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q01", "moduleId": "quantity", "knowledgePoint": "行程问题",
+    "stem": "甲从A地到B地，去程速度为60千米/时，返程速度为40千米/时，往返共用5小时。A、B两地相距多少千米？",
+    "options": [{"key":"A","text":"100"},{"key":"B","text":"120"},{"key":"C","text":"150"},{"key":"D","text":"180"}],
+    "answer": "B", "analysis": "同一路程下时间与速度成反比，去返时间比为2:3，共5小时，去程2小时，路程为60×2=120千米。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q02", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "一项工程，甲单独完成需10天，乙单独完成需15天。两人合作3天后由甲单独完成，还需多少天？",
+    "options": [{"key":"A","text":"4"},{"key":"B","text":"5"},{"key":"C","text":"6"},{"key":"D","text":"7"}],
+    "answer": "B", "analysis": "甲乙效率和为1/10+1/15=1/6，3天完成1/2，剩余1/2由甲完成需(1/2)÷(1/10)=5天。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q03", "moduleId": "quantity", "knowledgePoint": "概率问题",
+    "stem": "袋中有3个红球和2个蓝球，随机取出2个球，恰好一红一蓝的概率是多少？",
+    "options": [{"key":"A","text":"2/5"},{"key":"B","text":"1/2"},{"key":"C","text":"3/5"},{"key":"D","text":"4/5"}],
+    "answer": "C", "analysis": "全部取法为C(5,2)=10种，一红一蓝有3×2=6种，概率为6/10=3/5。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q04", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "某产品先提价20%，随后按提价后的价格降价20%。最终价格是原价的多少？",
+    "options": [{"key":"A","text":"96%"},{"key":"B","text":"100%"},{"key":"C","text":"104%"},{"key":"D","text":"80%"}],
+    "answer": "A", "analysis": "设原价为1，变化后为1×1.2×0.8=0.96，即原价的96%。涨跌幅相同不代表回到原价。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "q05", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "5名同学的平均成绩为78分，前4名同学的平均成绩为76分，第5名同学的成绩是多少分？",
+    "options": [{"key":"A","text":"82"},{"key":"B","text":"84"},{"key":"C","text":"86"},{"key":"D","text":"88"}],
+    "answer": "C", "analysis": "5人总分为390分，前4人总分为304分，第5人得分为390-304=86分。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "q06", "moduleId": "quantity", "knowledgePoint": "概率问题",
+    "stem": "数列2，6，12，20，30，下一项是：",
+    "options": [{"key":"A","text":"36"},{"key":"B","text":"40"},{"key":"C","text":"42"},{"key":"D","text":"44"}],
+    "answer": "C", "analysis": "相邻两项之差依次为4、6、8、10，下一差值为12，因此下一项为30+12=42。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "q07", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "现有200克浓度为20%的盐水，加入多少克水后浓度变为10%？",
+    "options": [{"key":"A","text":"100"},{"key":"B","text":"150"},{"key":"C","text":"200"},{"key":"D","text":"250"}],
+    "answer": "C", "analysis": "盐为40克且保持不变。浓度10%时总质量应为40÷10%=400克，需加水200克。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q08", "moduleId": "quantity", "knowledgePoint": "行程问题",
+    "stem": "钟表显示3时30分时，时针与分针的较小夹角是多少度？",
+    "options": [{"key":"A","text":"60"},{"key":"B","text":"75"},{"key":"C","text":"90"},{"key":"D","text":"105"}],
+    "answer": "B", "analysis": "3时30分，分针在180度位置，时针在3点后移动15度，即105度位置，夹角为75度。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q09", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "一个长方形周长为60厘米，长与宽之比为3:2，其面积是多少平方厘米？",
+    "options": [{"key":"A","text":"180"},{"key":"B","text":"200"},{"key":"C","text":"216"},{"key":"D","text":"240"}],
+    "answer": "C", "analysis": "长宽和为30，按3:2分得长18、宽12，面积为18×12=216平方厘米。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q10", "moduleId": "quantity", "knowledgePoint": "概率问题",
+    "stem": "已知x+1/x=3，则x²+1/x²等于：",
+    "options": [{"key":"A","text":"5"},{"key":"B","text":"7"},{"key":"C","text":"9"},{"key":"D","text":"11"}],
+    "answer": "B", "analysis": "两边平方得x²+2+1/x²=9，所以x²+1/x²=7。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "q11", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "一件商品标价500元，先打八折，再使用50元优惠券，实际支付多少元？",
+    "options": [{"key":"A","text":"350"},{"key":"B","text":"360"},{"key":"C","text":"400"},{"key":"D","text":"450"}],
+    "answer": "A", "analysis": "打八折后为500×0.8=400元，再减50元，实际支付350元。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "q12", "moduleId": "quantity", "knowledgePoint": "工程问题",
+    "stem": "某会议室原有48个座位，扩建后座位数增加25%，现有多少个座位？",
+    "options": [{"key":"A","text":"54"},{"key":"B","text":"58"},{"key":"C","text":"60"},{"key":"D","text":"64"}],
+    "answer": "C", "analysis": "增加后的数量为48×(1+25%)=48×1.25=60个。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "q13", "moduleId": "quantity", "knowledgePoint": "概率问题",
+    "stem": "甲、乙人数比为2:3，乙、丙人数比为4:5，则甲占三组总人数的比例为：",
+    "options": [{"key":"A","text":"8/35"},{"key":"B","text":"2/7"},{"key":"C","text":"3/10"},{"key":"D","text":"1/3"}],
+    "answer": "A", "analysis": "统一乙为12份，则甲8份、丙15份，总计35份，甲占8/35。", "difficulty": 3, "source": "builtin"
+  },
+  {
+    "id": "q14", "moduleId": "quantity", "knowledgePoint": "行程问题",
+    "stem": "汽车按每小时50千米行驶会准时到达，若每小时行驶60千米可提前1小时。全程多少千米？",
+    "options": [{"key":"A","text":"240"},{"key":"B","text":"300"},{"key":"C","text":"360"},{"key":"D","text":"420"}],
+    "answer": "B", "analysis": "设路程为S，则S/50-S/60=1，解得S=300千米。", "difficulty": 3, "source": "builtin"
+  },
+  {
+    "id": "q15", "moduleId": "quantity", "knowledgePoint": "概率问题",
+    "stem": "一批苹果多于30个少于50个，每5个装一袋余3个，每7个装一袋余1个，共有多少个苹果？",
+    "options": [{"key":"A","text":"33"},{"key":"B","text":"38"},{"key":"C","text":"43"},{"key":"D","text":"48"}],
+    "answer": "C", "analysis": "在选项中检验，43除以5余3，除以7余1，且数量在30至50之间。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r01", "moduleId": "reasoning", "knowledgePoint": "图形推理",
+    "stem": "一组图形依次为圆形、三角形、正方形、正五边形。按规律，下一个图形应为：",
+    "options": [{"key":"A","text":"椭圆"},{"key":"B","text":"正六边形"},{"key":"C","text":"五角星"},{"key":"D","text":"正方形"}],
+    "answer": "B", "analysis": "图形边数依次为0（圆）、3、4、5，后续应增加为6边，即正六边形。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "r02", "moduleId": "reasoning", "knowledgePoint": "图形推理",
+    "stem": "某图形序列中，第一幅有1个黑点，第二幅有3个，第三幅有6个，第四幅有10个。第五幅应有多少个黑点？",
+    "options": [{"key":"A","text":"12"},{"key":"B","text":"14"},{"key":"C","text":"15"},{"key":"D","text":"16"}],
+    "answer": "C", "analysis": "相邻数量差为2、3、4，下一差值为5，因此第五幅有10+5=15个黑点。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r03", "moduleId": "reasoning", "knowledgePoint": "图形推理",
+    "stem": "箭头方向依次为上、右、下、左、上。下一项箭头方向是：",
+    "options": [{"key":"A","text":"上"},{"key":"B","text":"右"},{"key":"C","text":"下"},{"key":"D","text":"左"}],
+    "answer": "B", "analysis": "箭头每次顺时针旋转90度，上之后再次转向右。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "r04", "moduleId": "reasoning", "knowledgePoint": "图形推理",
+    "stem": "下列图形中，一定同时具有两条对称轴的是：",
+    "options": [{"key":"A","text":"一般平行四边形"},{"key":"B","text":"等腰三角形"},{"key":"C","text":"长方形"},{"key":"D","text":"直角梯形"}],
+    "answer": "C", "analysis": "长方形沿水平和竖直中线均轴对称，具有两条对称轴；等腰三角形通常只有一条。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r05", "moduleId": "reasoning", "knowledgePoint": "逻辑判断",
+    "stem": "所有参加培训的人都通过了测试，小周没有通过测试。可以推出：",
+    "options": [{"key":"A","text":"小周参加了培训"},{"key":"B","text":"小周没有参加培训"},{"key":"C","text":"通过测试的人都参加了培训"},{"key":"D","text":"未参加培训的人都未通过测试"}],
+    "answer": "B", "analysis": "“参加培训→通过测试”，小周未通过，根据否后必否前，可推出小周未参加培训。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r06", "moduleId": "reasoning", "knowledgePoint": "逻辑判断",
+    "stem": "如果明天下雨，活动就改到室内。活动没有改到室内。由此可以推出：",
+    "options": [{"key":"A","text":"明天不会下雨"},{"key":"B","text":"明天一定晴天"},{"key":"C","text":"活动已经取消"},{"key":"D","text":"室内场地不可用"}],
+    "answer": "A", "analysis": "条件关系为“下雨→改室内”，现在否定后件，可否定前件，即明天不下雨；不下雨不等于一定晴天。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "r07", "moduleId": "reasoning", "knowledgePoint": "逻辑判断",
+    "stem": "甲、乙、丙三人中只有一人会游泳。已知甲说“乙会游泳”，乙说“丙会游泳”，丙说“我不会游泳”，三句话中只有一句为真。会游泳的是：",
+    "options": [{"key":"A","text":"甲"},{"key":"B","text":"乙"},{"key":"C","text":"丙"},{"key":"D","text":"无法确定"}],
+    "answer": "C", "analysis": "若丙会游泳，则甲的话假、乙的话真、丙的话假，恰有一句真，符合条件。", "difficulty": 3, "source": "builtin"
+  },
+  {
+    "id": "r08", "moduleId": "reasoning", "knowledgePoint": "逻辑判断",
+    "stem": "某单位调查发现，经常参加体育锻炼的员工病假天数较少。以下哪项最能削弱“锻炼减少病假”的结论？",
+    "options": [{"key":"A","text":"员工喜欢不同的运动项目"},{"key":"B","text":"身体状况较好的员工更愿意参加锻炼"},{"key":"C","text":"单位附近新建了体育馆"},{"key":"D","text":"部分员工选择周末锻炼"}],
+    "answer": "B", "analysis": "B项指出可能是健康状况同时导致多锻炼、少病假，存在反向因果，直接削弱原结论。", "difficulty": 3, "source": "builtin"
+  },
+  {
+    "id": "r09", "moduleId": "reasoning", "knowledgePoint": "类比推理",
+    "stem": "种子：植物，相当于：",
+    "options": [{"key":"A","text":"鸡蛋：母鸡"},{"key":"B","text":"矿石：金属"},{"key":"C","text":"学生：学校"},{"key":"D","text":"雨水：河流"}],
+    "answer": "B", "analysis": "种子经过生长可成为植物，矿石经过加工可得到金属，均为原料或初始形态到产物的对应。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r10", "moduleId": "reasoning", "knowledgePoint": "类比推理",
+    "stem": "医生：听诊器，相当于：",
+    "options": [{"key":"A","text":"教师：黑板"},{"key":"B","text":"病人：药品"},{"key":"C","text":"司机：乘客"},{"key":"D","text":"作家：读者"}],
+    "answer": "A", "analysis": "听诊器是医生常用的工作工具，黑板是教师常用的教学工具，均为职业与工具关系。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "r11", "moduleId": "reasoning", "knowledgePoint": "类比推理",
+    "stem": "节约：浪费，相当于：",
+    "options": [{"key":"A","text":"清醒：睡眠"},{"key":"B","text":"勤奋：懒惰"},{"key":"C","text":"春天：秋天"},{"key":"D","text":"白天：阳光"}],
+    "answer": "B", "analysis": "节约与浪费是反义关系，勤奋与懒惰同样构成反义关系。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "r12", "moduleId": "reasoning", "knowledgePoint": "定义判断",
+    "stem": "沉没成本是指已经发生且无法收回的支出。下列属于因沉没成本影响决策的是：",
+    "options": [{"key":"A","text":"因电影不好看但票已买，仍坚持看完"},{"key":"B","text":"比较两家超市价格后选择便宜的一家"},{"key":"C","text":"下雨后决定改乘地铁"},{"key":"D","text":"根据天气预报携带雨伞"}],
+    "answer": "A", "analysis": "电影票款已支付且无法收回，继续观看只是因为不愿“浪费”已付成本，符合沉没成本影响决策。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r13", "moduleId": "reasoning", "knowledgePoint": "定义判断",
+    "stem": "角色冲突指个人承担的不同社会角色对其提出不相容的要求。下列属于角色冲突的是：",
+    "options": [{"key":"A","text":"小李既想陪伴生病的孩子，又必须参加单位紧急会议"},{"key":"B","text":"小王学习两门外语"},{"key":"C","text":"小张周末先运动再读书"},{"key":"D","text":"老陈选择乘公交上班"}],
+    "answer": "A", "analysis": "小李作为家长和员工的两个角色在同一时间提出相互冲突的要求，符合定义。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "r14", "moduleId": "reasoning", "knowledgePoint": "定义判断",
+    "stem": "绿色消费是以节约资源、保护环境为导向的消费行为。下列最符合绿色消费的是：",
+    "options": [{"key":"A","text":"频繁更换仍可使用的手机"},{"key":"B","text":"购买一次性餐具备用"},{"key":"C","text":"优先选择可重复灌装的日用品"},{"key":"D","text":"只购买包装最精美的商品"}],
+    "answer": "C", "analysis": "可重复灌装能减少包装和资源消耗，最符合节约资源、保护环境的定义。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "r15", "moduleId": "reasoning", "knowledgePoint": "定义判断",
+    "stem": "信息茧房指人们因持续接触相似信息而逐渐被局限在特定观点中。下列最符合该定义的是：",
+    "options": [{"key":"A","text":"主动阅读立场不同的文章"},{"key":"B","text":"算法不断推荐同类内容，用户越来越排斥其他观点"},{"key":"C","text":"图书馆按主题整理书籍"},{"key":"D","text":"新闻节目报道多个领域"}],
+    "answer": "B", "analysis": "持续接收同类推荐并排斥其他观点，体现了信息范围收窄和观点固化，符合信息茧房。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "d01", "moduleId": "data-analysis", "knowledgePoint": "增长率",
+    "stem": "某市新能源汽车保有量由2024年的120万辆增加到2025年的150万辆，同比增长约：",
+    "options": [{"key":"A","text":"20%"},{"key":"B","text":"25%"},{"key":"C","text":"30%"},{"key":"D","text":"35%"}],
+    "answer": "B", "analysis": "增长量为30万辆，增长率为30÷120=25%。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d02", "moduleId": "data-analysis", "knowledgePoint": "增长率",
+    "stem": "某企业今年营业收入240亿元，同比增长20%。去年营业收入为多少亿元？",
+    "options": [{"key":"A","text":"180"},{"key":"B","text":"192"},{"key":"C","text":"200"},{"key":"D","text":"210"}],
+    "answer": "C", "analysis": "基期量=现期量÷(1+增长率)=240÷1.2=200亿元。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "d03", "moduleId": "data-analysis", "knowledgePoint": "增长率",
+    "stem": "某地区粮食产量为500万吨，第一年增长10%，第二年在第一年基础上增长20%，两年后产量为：",
+    "options": [{"key":"A","text":"620万吨"},{"key":"B","text":"650万吨"},{"key":"C","text":"660万吨"},{"key":"D","text":"700万吨"}],
+    "answer": "C", "analysis": "连续增长应连乘，500×1.1×1.2=660万吨，不能直接将增长率相加。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "d04", "moduleId": "data-analysis", "knowledgePoint": "增长率",
+    "stem": "某产品市场占有率由8%提高到10%，提高了多少个百分点？",
+    "options": [{"key":"A","text":"1"},{"key":"B","text":"2"},{"key":"C","text":"20"},{"key":"D","text":"25"}],
+    "answer": "B", "analysis": "百分点比较的是两个百分数的直接差值，10%-8%=2个百分点。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d05", "moduleId": "data-analysis", "knowledgePoint": "增长率",
+    "stem": "某地今年一般公共预算收入增长18%，上年增长15%。今年增速比上年提高：",
+    "options": [{"key":"A","text":"2个百分点"},{"key":"B","text":"3个百分点"},{"key":"C","text":"15个百分点"},{"key":"D","text":"20个百分点"}],
+    "answer": "B", "analysis": "增速差为18%-15%=3个百分点。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d06", "moduleId": "data-analysis", "knowledgePoint": "比重",
+    "stem": "某园区共有企业2400家，其中高新技术企业600家，高新技术企业占比为：",
+    "options": [{"key":"A","text":"20%"},{"key":"B","text":"25%"},{"key":"C","text":"30%"},{"key":"D","text":"40%"}],
+    "answer": "B", "analysis": "比重=部分量÷整体量=600÷2400=25%。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d07", "moduleId": "data-analysis", "knowledgePoint": "比重",
+    "stem": "某季度四类产品总销量为500万件，A类占40%，A类销量为多少万件？",
+    "options": [{"key":"A","text":"150"},{"key":"B","text":"180"},{"key":"C","text":"200"},{"key":"D","text":"240"}],
+    "answer": "C", "analysis": "部分量=整体量×比重=500×40%=200万件。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d08", "moduleId": "data-analysis", "knowledgePoint": "比重",
+    "stem": "某单位共有职工800人，其中男性480人，女性职工占比为：",
+    "options": [{"key":"A","text":"35%"},{"key":"B","text":"40%"},{"key":"C","text":"45%"},{"key":"D","text":"60%"}],
+    "answer": "B", "analysis": "女性有800-480=320人，占比为320÷800=40%。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d09", "moduleId": "data-analysis", "knowledgePoint": "比重",
+    "stem": "某月进出口总额120亿元，其中出口额75亿元，出口额占进出口总额的比重为：",
+    "options": [{"key":"A","text":"55%"},{"key":"B","text":"60%"},{"key":"C","text":"62.5%"},{"key":"D","text":"65%"}],
+    "answer": "C", "analysis": "出口比重为75÷120=0.625，即62.5%。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "d10", "moduleId": "data-analysis", "knowledgePoint": "比重",
+    "stem": "某地区三次产业增加值占比分别为第一产业25%、第二产业45%、第三产业30%。占比最高与最低相差：",
+    "options": [{"key":"A","text":"15个百分点"},{"key":"B","text":"20个百分点"},{"key":"C","text":"25个百分点"},{"key":"D","text":"30个百分点"}],
+    "answer": "B", "analysis": "最高为第二产业45%，最低为第一产业25%，相差20个百分点。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d11", "moduleId": "data-analysis", "knowledgePoint": "平均数",
+    "stem": "某商店一、二、三月销售额分别为100万元、120万元和140万元，月均销售额为：",
+    "options": [{"key":"A","text":"110万元"},{"key":"B","text":"120万元"},{"key":"C","text":"125万元"},{"key":"D","text":"130万元"}],
+    "answer": "B", "analysis": "月均销售额=(100+120+140)÷3=120万元。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d12", "moduleId": "data-analysis", "knowledgePoint": "平均数",
+    "stem": "5个生产小组本月总产值为650万元，平均每组产值为：",
+    "options": [{"key":"A","text":"120万元"},{"key":"B","text":"125万元"},{"key":"C","text":"130万元"},{"key":"D","text":"135万元"}],
+    "answer": "C", "analysis": "平均数=总量÷份数=650÷5=130万元。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d13", "moduleId": "data-analysis", "knowledgePoint": "平均数",
+    "stem": "某运输队3小时行驶180千米，其平均速度为：",
+    "options": [{"key":"A","text":"50千米/时"},{"key":"B","text":"55千米/时"},{"key":"C","text":"60千米/时"},{"key":"D","text":"65千米/时"}],
+    "answer": "C", "analysis": "平均速度=总路程÷总时间=180÷3=60千米/时。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d14", "moduleId": "data-analysis", "knowledgePoint": "平均数",
+    "stem": "某批12件商品销售总额960元，平均每件售价为：",
+    "options": [{"key":"A","text":"75元"},{"key":"B","text":"80元"},{"key":"C","text":"85元"},{"key":"D","text":"90元"}],
+    "answer": "B", "analysis": "平均售价为960÷12=80元。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "d15", "moduleId": "data-analysis", "knowledgePoint": "平均数",
+    "stem": "甲班40人平均分80分，乙班60人平均分90分，两班合计平均分为：",
+    "options": [{"key":"A","text":"84分"},{"key":"B","text":"85分"},{"key":"C","text":"86分"},{"key":"D","text":"88分"}],
+    "answer": "C", "analysis": "应按人数加权，合计平均分=(40×80+60×90)÷100=86分。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "c01", "moduleId": "common-sense", "knowledgePoint": "政治",
+    "stem": "我国的根本政治制度是：",
+    "options": [{"key":"A","text":"人民代表大会制度"},{"key":"B","text":"基层群众自治制度"},{"key":"C","text":"民族区域自治制度"},{"key":"D","text":"多党轮流执政制度"}],
+    "answer": "A", "analysis": "人民代表大会制度是我国的根本政治制度，其他相关制度属于基本政治制度范畴。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c02", "moduleId": "common-sense", "knowledgePoint": "政治",
+    "stem": "公共政策制定中强调问需于民、问计于民，主要体现的发展思想是：",
+    "options": [{"key":"A","text":"以资本为中心"},{"key":"B","text":"以人民为中心"},{"key":"C","text":"以速度为中心"},{"key":"D","text":"以规模为中心"}],
+    "answer": "B", "analysis": "问需、问计于民强调政策回应人民需要，体现以人民为中心的发展思想。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c03", "moduleId": "common-sense", "knowledgePoint": "政治",
+    "stem": "推进国家治理现代化，要求行政机关行使权力时首先做到：",
+    "options": [{"key":"A","text":"法无授权不可为"},{"key":"B","text":"只看结果不看程序"},{"key":"C","text":"以内部意见代替法律"},{"key":"D","text":"扩大自由裁量且不受监督"}],
+    "answer": "A", "analysis": "依法行政要求行政权力来源合法、边界清晰，行政机关应遵循“法无授权不可为”。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "c04", "moduleId": "common-sense", "knowledgePoint": "法律",
+    "stem": "在我国，通常情况下自然人年满多少周岁为成年人？",
+    "options": [{"key":"A","text":"16周岁"},{"key":"B","text":"18周岁"},{"key":"C","text":"20周岁"},{"key":"D","text":"22周岁"}],
+    "answer": "B", "analysis": "《民法典》规定，十八周岁以上的自然人为成年人。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c05", "moduleId": "common-sense", "knowledgePoint": "法律",
+    "stem": "下列规范性文件中，法律效力最高的是：",
+    "options": [{"key":"A","text":"宪法"},{"key":"B","text":"行政法规"},{"key":"C","text":"地方性法规"},{"key":"D","text":"部门规章"}],
+    "answer": "A", "analysis": "宪法是国家的根本法，具有最高法律效力，其他规范性文件不得与其相抵触。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c06", "moduleId": "common-sense", "knowledgePoint": "法律",
+    "stem": "为制止正在进行的不法侵害，对侵害人造成必要损害的行为，依法可能构成：",
+    "options": [{"key":"A","text":"正当防卫"},{"key":"B","text":"紧急避险"},{"key":"C","text":"无因管理"},{"key":"D","text":"不当得利"}],
+    "answer": "A", "analysis": "针对正在进行的不法侵害，为保护合法权益而制止侵害的行为，符合正当防卫的基本特征。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "c07", "moduleId": "common-sense", "knowledgePoint": "法律",
+    "stem": "劳动者依法享有的权利不包括：",
+    "options": [{"key":"A","text":"取得劳动报酬"},{"key":"B","text":"休息休假"},{"key":"C","text":"接受职业技能培训"},{"key":"D","text":"随意泄露用人单位商业秘密"}],
+    "answer": "D", "analysis": "劳动者享有报酬、休息休假和培训等权利，但对依法应保密的信息负有相应义务。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c08", "moduleId": "common-sense", "knowledgePoint": "历史人文",
+    "stem": "古代陆上丝绸之路大规模开拓与哪一朝代关系最为密切？",
+    "options": [{"key":"A","text":"秦朝"},{"key":"B","text":"汉朝"},{"key":"C","text":"宋朝"},{"key":"D","text":"明朝"}],
+    "answer": "B", "analysis": "西汉张骞出使西域后，中原与西域交通联系加强，陆上丝绸之路逐步形成和发展。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c09", "moduleId": "common-sense", "knowledgePoint": "历史人文",
+    "stem": "下列不属于中国古代四大发明的是：",
+    "options": [{"key":"A","text":"造纸术"},{"key":"B","text":"指南针"},{"key":"C","text":"火药"},{"key":"D","text":"地动仪"}],
+    "answer": "D", "analysis": "四大发明为造纸术、印刷术、火药和指南针；地动仪是重要古代科技成果，但不在其中。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c10", "moduleId": "common-sense", "knowledgePoint": "历史人文",
+    "stem": "《清明上河图》主要描绘的是哪一时期的城市生活？",
+    "options": [{"key":"A","text":"汉代长安"},{"key":"B","text":"唐代洛阳"},{"key":"C","text":"北宋汴京"},{"key":"D","text":"明代南京"}],
+    "answer": "C", "analysis": "《清明上河图》以长卷形式展现北宋都城汴京及汴河沿岸的社会生活。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "c11", "moduleId": "common-sense", "knowledgePoint": "科技",
+    "stem": "绿色植物进行光合作用时，主要吸收哪种气体？",
+    "options": [{"key":"A","text":"氧气"},{"key":"B","text":"二氧化碳"},{"key":"C","text":"氮气"},{"key":"D","text":"氢气"}],
+    "answer": "B", "analysis": "光合作用利用光能，将二氧化碳和水合成有机物，并释放氧气。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c12", "moduleId": "common-sense", "knowledgePoint": "科技",
+    "stem": "在高海拔地区，水的沸点通常低于100℃，主要原因是：",
+    "options": [{"key":"A","text":"空气湿度更大"},{"key":"B","text":"大气压较低"},{"key":"C","text":"太阳辐射较弱"},{"key":"D","text":"水中矿物质更多"}],
+    "answer": "B", "analysis": "液体沸点随外界气压降低而降低，高海拔地区大气压较低，因此水更早沸腾。", "difficulty": 2, "source": "builtin"
+  },
+  {
+    "id": "c13", "moduleId": "common-sense", "knowledgePoint": "科技",
+    "stem": "声音不能在哪种环境中传播？",
+    "options": [{"key":"A","text":"空气"},{"key":"B","text":"水"},{"key":"C","text":"钢铁"},{"key":"D","text":"真空"}],
+    "answer": "D", "analysis": "声音是机械波，传播需要介质；真空中没有可传递振动的介质。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c14", "moduleId": "common-sense", "knowledgePoint": "科技",
+    "stem": "北斗卫星导航系统主要利用卫星信号为用户提供：",
+    "options": [{"key":"A","text":"定位、导航和授时服务"},{"key":"B","text":"海水淡化服务"},{"key":"C","text":"土壤直接增肥服务"},{"key":"D","text":"地震完全预测服务"}],
+    "answer": "A", "analysis": "卫星导航系统的核心功能包括定位、导航和精确授时，并可支持多种行业应用。", "difficulty": 1, "source": "builtin"
+  },
+  {
+    "id": "c15", "moduleId": "common-sense", "knowledgePoint": "科技",
+    "stem": "设置网络账户密码时，下列做法相对更安全的是：",
+    "options": [{"key":"A","text":"所有平台使用同一简单密码"},{"key":"B","text":"使用生日作为密码"},{"key":"C","text":"使用较长且混合多类字符的独立密码"},{"key":"D","text":"把密码公开写在个人主页"}],
+    "answer": "C", "analysis": "较长、字符类型多样且各平台独立的密码更难被猜测，也能降低一个平台泄露后连带受损的风险。", "difficulty": 1, "source": "builtin"
+  }
+]
