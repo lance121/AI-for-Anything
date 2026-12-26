@@ -16,4 +16,5 @@ Thumbs.db
 .vscode/
 .idea/
 /shenlun-studio/data/
+/xunke-studio/data/
 *.zip

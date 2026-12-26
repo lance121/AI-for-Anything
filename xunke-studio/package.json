@@ -1,0 +1,104 @@
+{
+  "name": "local-lead-studio",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test",
+    "check": "node --check server.js && node --check lib/services.js && node --check desktop/main.js && node --check desktop/local-service.js && node --check desktop/frame-capture.js && node --check public/app.js",
+    "desktop": "electron .",
+    "build:win": "electron-builder --win nsis --x64 --publish never",
+    "build:dir": "electron-builder --win --x64 --dir --publish never",
+    "smoke:desktop": "node scripts/smoke-desktop.mjs"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0",
+    "express": "5.1.0",
+    "fflate": "0.8.4",
+    "undici": "6.29.2"
+  },
+  "devDependencies": {
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
+    "exceljs": "4.4.0",
+    "happy-dom": "21.0.4"
+  },
+  "overrides": {
+    "css-what": "8.1.0",
+    "unzipper": "0.12.5",
+    "uuid": "11.1.1"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "description": "本地客户研究工作台，支持地图采集、联系方式补全、AI分析与Excel导出",
+  "author": "Local Lead Studio",
+  "main": "desktop/main.js",
+  "build": {
+    "appId": "cn.localleadstudio.xunke",
+    "productName": "寻客",
+    "executableName": "Xunke",
+    "asar": true,
+    "directories": {
+      "output": "dist",
+      "buildResources": "desktop/assets"
+    },
+    "files": [
+      "desktop/**/*",
+      "lib/**/*",
+      "public/**/*",
+      "server.js",
+      "package.json",
+      "README.md",
+      "!**/*.map",
+      "!**/test/**",
+      "!**/tests/**",
+      "!**/example/**",
+      "!**/examples/**"
+    ],
+    "artifactName": "Xunke-Setup-${version}-${arch}.${ext}",
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "desktop/assets/icon.ico",
+      "signAndEditExecutable": true
+    },
+    "nsis": {
+      "oneClick": false,
+      "perMachine": false,
+      "allowElevation": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "寻客",
+      "uninstallDisplayName": "寻客",
+      "deleteAppDataOnUninstall": false,
+      "installerIcon": "desktop/assets/icon.ico",
+      "uninstallerIcon": "desktop/assets/icon.ico",
+      "installerLanguages": [
+        "zh_CN",
+        "en_US"
+      ],
+      "language": "2052",
+      "displayLanguageSelector": false,
+      "runAfterFinish": true
+    },
+    "npmRebuild": false,
+    "extraResources": [
+      {
+        "from": "chrome-extension",
+        "to": "chrome-extension",
+        "filter": [
+          "**/*"
+        ]
+      }
+    ]
+  }
+}

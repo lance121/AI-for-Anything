@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>寻客 · 客户研究工作台</title><link rel="icon" href="/favicon.ico" sizes="any"><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body>
+<aside class="sidebar">
+<a class="brand" href="/"><span class="brand-icon"><img src="/brand-icon.png" alt="寻客标志" width="40" height="40"></span><span>寻客<span class="brand-sub">LEAD RESEARCH STUDIO</span></span></a>
+<div class="workspace"><span class="online"></span>我的研究工作台 <span class="tag">本机</span></div>
+
+<nav><button class="nav active" data-view="leads"><span>▦</span>客户线索<span class="nav-count" id="nav-count">0</span></button><button class="nav" data-view="history"><span>◷</span>采集任务</button><button class="nav" data-view="settings"><span>⚙</span>服务设置</button></nav>
+
+<div class="local-status"><span class="online"></span><div>本机保存</div></div>
+</aside>
+<main>
+<header><div class="breadcrumb"><b id="page-name">客户线索</b></div><div class="header-right"><span class="local-pill"><span class="online"></span> 本机工作台</span><span class="avatar">我</span></div></header>
+<section class="view" id="view-leads">
+<div class="page-title"><div><h1>寻找目标客户</h1><p>填写市场信息，生成线索与 Excel。</p></div><button class="btn light" id="export-top" disabled>↓ 导出 Excel</button></div>
+<div class="search-card">
+<div class="card-heading"><h2><span class="step-dot">01</span>确定目标市场</h2><div class="market-tools"><button class="text-link" id="demo-top">先体验演示 →</button><button class="text-link" id="import-browser">导入插件 JSON ↑</button><input id="browser-file" type="file" accept=".json,application/json" hidden><button class="text-link" id="import-csv">导入 CSV ↑</button><button class="text-link" id="download-template">下载 CSV 模板 ↓</button><input id="csv-file" type="file" accept=".csv,text/csv" hidden></div></div>
+<form id="market-form">
+<div class="market-grid"><label>目标国家<input name="country" required maxlength="160" placeholder="例如 United Kingdom" value="United Kingdom"></label><label>区域 / 城市<input name="region" required maxlength="160" placeholder="例如 London" value="London"></label><label class="category-label">商品类目 / 搜索关键词<input name="category" required maxlength="160" placeholder="例如 home decor stores" value="home decor stores"></label><label>客户数量<select name="limit"><option value="5">5 家</option><option value="10">10 家</option><option value="20" selected>20 家</option><option value="40">40 家</option><option value="60">60 家</option></select></label></div>
+<div class="icp-row"><label>理想客户画像（可选）<textarea name="icp" maxlength="6000" rows="2" placeholder="例如 独立家居零售商，有稳定采购需求，关注可持续材料，优先中型门店"></textarea></label></div>
+<div class="search-footer"><div class="options"><label><input type="checkbox" name="crawl" checked>官网采集</label><label><input type="checkbox" name="enrich" checked>瀑布式补全</label><label><input type="checkbox" name="verify" checked>邮箱检查</label><label><input type="checkbox" name="ai" checked>AI 分析</label></div><button class="btn primary" id="start" type="submit">⌕ 开始寻找客户 <span>→</span></button></div>
+</form>
+<div class="source-note"><strong>Google Places 采集需要 API Key，调用可能收费。</strong>Chrome 插件导入无需 Google Key。 <a href="https://cloud.google.com/maps-platform/terms" target="_blank" rel="noopener noreferrer">Google Maps 条款</a></div>
+</div>
+<div class="job-status hidden" id="job-status"><div class="job-main"><div><span class="pulse"></span><strong id="job-message"></strong><small id="job-counter"></small></div><div class="progress-track" role="progressbar" aria-label="客户研究进度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="job-progress"><span id="job-progress-fill"></span></div><div class="job-stage" id="job-stage"></div></div><button class="btn small light" id="cancel-job">取消任务</button></div>
+<div class="stats"><article><span class="stat-icon green">▦</span><div><span>客户线索</span><strong id="stat-total">0<small>家</small></strong></div></article><article><span class="stat-icon purple">✧</span><div><span>高分线索</span><strong id="stat-high">0<small>≥ 80 分</small></strong></div></article><article><span class="stat-icon amber">✉</span><div><span>含邮箱的客户</span><strong id="stat-email">0<small>家</small></strong></div></article><article><span class="stat-icon blue">◎</span><div><span>含公开 WhatsApp</span><strong id="stat-wa">0<small>家</small></strong></div></article></div>
+<div class="results-card">
+<div class="results-heading"><div><h2>客户线索 <span id="result-count">0</span></h2><p id="result-sub">选择目标市场，开始建立你的客户清单</p></div><div class="result-actions"><button class="btn small light" id="analyze-again" disabled>✧ 重新分析</button><button class="btn small light" id="export-results" disabled>↓ Excel</button></div></div>
+<div class="filter-bar"><div class="filter-tabs"><button class="filter-tab active" data-filter="all">全部线索</button><button class="filter-tab" data-filter="high">高分客户</button><button class="filter-tab" data-filter="email">有邮箱</button></div><input type="search" id="search-leads" placeholder="⌕ 搜索客户名称或地址" aria-label="搜索客户"></div>
+<div class="table-wrap"><table><thead><tr><th>客户 / 地址</th><th>AI 评分</th><th>规模估算</th><th>联系方式</th><th>社媒 / 粉丝数</th><th></th></tr></thead><tbody id="lead-rows"></tbody></table><div class="empty" id="empty"><div class="empty-symbol">⌕</div><h3>你的下一笔生意，从这里开始</h3><p>填写上方市场信息，让寻客帮你整理第一批客户。</p><button class="btn light" id="demo-empty">查看演示线索 →</button></div></div>
+<div class="table-footer"><span id="table-footer">暂无客户数据</span></div>
+</div>
+
+</section>
+<section class="view hidden" id="view-history"><div class="page-title"><div><h1>采集任务</h1></div><button class="btn primary" id="new-job">＋ 新建任务</button></div><div id="history-list"></div></section>
+<section class="view hidden" id="view-settings"><div class="page-title"><div><h1>服务设置</h1><p>粘贴 API Key 后点“保存 Key”，也可按 Enter。</p></div><span class="tag">仅保存在本机</span></div>
+<form id="settings-form">
+<div class="settings-card"><div class="section-number">01</div><div class="settings-content"><h2>Google Maps / Places</h2><p>请启用 Places API（新版）和结算。</p><label>Google Places API Key<div class="key-input-row"><input type="password" name="googleKey" data-api-key autocomplete="off" placeholder="粘贴 Google API Key"><button type="button" class="btn small light key-save" data-save-key="googleKey">保存 Key</button></div></label><label class="check"><input type="checkbox" name="googleKeyClear">清除已保存的 Google Key</label></div></div>
+<div class="settings-card"><div class="section-number">02</div><div class="settings-content"><h2>AI 线索分析</h2><p>填写模型接口地址、模型名称和 API Key。DeepSeek Anthropic 接口可直接使用。</p><div class="two-cols"><label>接口基础 URL<input type="url" name="aiUrl" placeholder="https://api.openai.com/v1" required></label><label>模型名称<input name="aiModel" maxlength="200" placeholder="填写服务商提供的模型名称"></label></div><p class="provider-example">DeepSeek 示例&nbsp; <code>https://api.deepseek.com</code> · <code>deepseek-flash</code>（URL 不加 /v1）</p><label>网络代理地址（可选）<input type="url" name="httpProxy" placeholder="http://127.0.0.1:7890"></label><p class="hint proxy-hint">留空直连。使用 Clash 时填写代理地址。</p><label>API Key<div class="key-input-row"><input type="password" name="aiKey" data-api-key autocomplete="off" placeholder="粘贴模型 API Key"><button type="button" class="btn small light key-save" data-save-key="aiKey">保存 Key</button></div></label><div class="options"><label><input type="checkbox" name="vision" checked>向模型发送最多 2 张照片进行规模估算</label><label><input type="checkbox" name="aiKeyClear">清除已保存的 AI Key</label></div><p class="hint">开启照片分析会把最多 2 张照片和线索发送给模型。</p><button type="button" class="btn small light" id="test-ai">测试模型连接</button><span id="test-result" role="status"></span></div></div>
+<div class="settings-card"><div class="section-number">03</div><div class="settings-content"><h2>瀑布式联系方式补全</h2><p>最多配置 3 个邮箱、社媒或 WhatsApp 补全服务。</p><div id="providers"></div><details><summary>查看补全接口协议</summary><p>自定义服务使用 POST JSON，Authorization 使用 Bearer Key。发送 name、website、address、country 和 existingEmails，响应格式如下。粉丝数必须为数字，未知使用 null。</p><pre>{"emails":["sales@company.com"],"socials":[{"url":"https://instagram.com/company","followers":1200}],"whatsapp":["https://wa.me/真实号码"]}</pre><p>遇到接口失败会继续下一服务。当邮箱、粉丝数及 WhatsApp 都已补全时提前停止。</p></details></div></div>
+<div class="settings-card"><div class="section-number">04</div><div class="settings-content"><h2>邮箱验证服务</h2><p>可使用 Hunter、Tomba 或自定义服务验证邮箱。</p><div class="two-cols"><label>验证服务<select name="verifyType"><option value="custom">自定义 JSON 接口</option><option value="hunter">Hunter</option><option value="tomba">Tomba</option></select></label><label>验证 API Key<div class="key-input-row"><input type="password" name="verifyKey" data-api-key autocomplete="off" placeholder="粘贴验证 API Key"><button type="button" class="btn small light key-save" data-save-key="verifyKey">保存 Key</button></div></label></div><div class="two-cols"><label data-verify-custom>验证接口 URL<input type="url" name="verifyUrl" placeholder="https://your-service.example/verify"></label><label data-verify-tomba class="hidden">Tomba API Secret<div class="key-input-row"><input type="password" name="verifySecret" data-api-key autocomplete="off" placeholder="粘贴 Tomba Secret"><button type="button" class="btn small light key-save" data-save-key="verifySecret">保存 Secret</button></div></label></div><label data-verify-tomba class="check hidden"><input type="checkbox" name="verifySecretClear">清除已保存的 Tomba Secret</label><label class="check"><input type="checkbox" name="verifyKeyClear">清除已保存的验证 Key</label><details><summary>查看验证接口协议</summary><p>POST {"email":"sales@company.com"}，使用 Bearer Key。返回 {"status":"valid"}。无 MX 记录也可能存在 SMTP 回退，不能直接等同邮箱无效。</p></details></div></div>
+<div class="security-note">密钥保存在本机。云端模型会收到线索资料，使用本机模型可避免外发。</div>
+<div class="settings-footer"><span id="save-result" role="status"></span><button class="btn primary" type="submit">保存设置 →</button></div>
+</form></section>
+<footer><strong>寻客</strong><span>本机客户研究工作台</span></footer>
+</main>
+<dialog id="detail"><div class="dialog-top"><span class="eyebrow">LEAD PROFILE</span><button id="close-detail" class="close" aria-label="关闭">×</button></div><div id="detail-body"></div></dialog>
+<div id="toast" class="toast hidden" role="status"></div>
+</body></html>
+
+
